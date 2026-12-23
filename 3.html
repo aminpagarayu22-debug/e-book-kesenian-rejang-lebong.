@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 3: Aksara Kaganga - Identitas dan Warisan Tulisan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: { 950: '#05080F', 900: '#0B0F19', 800: '#151B2B', gold: '#D4AF37', goldLight: '#F3E5AB' }
+                    },
+                    fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['"Inter"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient { background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .gold-border { border: 1px solid rgba(212, 175, 55, 0.25); }
+        .aksara-card { transition: all 0.3s ease; }
+        .aksara-card:hover { transform: translateY(-4px); border-color: #D4AF37; }
+    </style>
+</head>
+<body class="bg-luxury-950 text-gray-300 font-sans antialiased selection:bg-luxury-gold selection:text-luxury-950">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-luxury-950/80 backdrop-blur-md border-b border-luxury-gold/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-luxury-gold hover:text-white transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                <span class="font-serif font-semibold">Kembali ke Beranda</span>
+            </a>
+            <span class="text-sm text-gray-500 hidden sm:block">Kesenian Budaya Rejang Lebong</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-16 max-w-4xl">
+        <div class="mb-12 text-center">
+            <span class="text-luxury-gold font-medium tracking-widest uppercase text-sm">Bab 3</span>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold text-white mt-3 mb-6">Aksara Kaganga: Identitas dan Warisan Tulisan</h1>
+            <div class="h-1 w-32 bg-luxury-gold mx-auto rounded-full"></div>
+        </div>
+
+        <article class="space-y-10 text-lg leading-relaxed font-light">
+            <section class="bg-luxury-800/30 p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">01.</span> Pengantar Aksara Kaganga
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    <strong>Aksara Kaganga</strong>, yang juga dikenal sebagai <em>Surat Ulu</em> atau <em>Surat Agung</em>, adalah sistem penulisan tradisional yang berkembang di kalangan masyarakat Rejang, Bengkulu, dan sebagian wilayah Sumatera Selatan. Aksara ini merupakan salah satu warisan intelektual Nusantara yang berakar dari rumpun aksara Brahmi (India Selatan) dan memiliki kemiripan dengan aksara Rencong (Aceh), aksara Lampung, serta aksara Batak.
+                </p>
+                <div class="border-l-4 border-luxury-gold pl-6 py-2 bg-luxury-900/50 rounded-r-lg my-6">
+                    <p class="text-luxury-goldLight italic font-serif text-xl">
+                        "Kaganga bukan sekadar huruf, melainkan jejak peradaban yang merekam suara, pikiran, dan jiwa leluhur Rejang."
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">02.</span> Struktur dan Komponen Aksara
+                </h2>
+                <p class="text-gray-400 mb-6">
+                    Aksara Kaganga memiliki sistem penulisan yang unik dan sistematis. Berikut adalah komponen-komponen utamanya:
+                </p>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div class="aksara-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Ka-Ga-Nga (Induk Aksara)</h4>
+                        <p class="text-sm text-gray-400">Tiga huruf induk yang menjadi nama aksara: <strong>Ka</strong>, <strong>Ga</strong>, dan <strong>Ng(a)</strong>. Dari ketigalah nama "Kaganga" berasal.</p>
+                    </div>
+                    <div class="aksara-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Anak Surat (Huruf Vokal)</h4>
+                        <p class="text-sm text-gray-400">Tanda diakritik yang mengubah bunyi vokal pada induk aksara, seperti <em>talang buntar</em> (a), <em>talang rimpi</em> (i), <em>talang melintang</em> (u), dan lain-lain.</p>
+                    </div>
+                    <div class="aksara-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Gasing (Konsonan Akhir)</h4>
+                        <p class="text-sm text-gray-400">Tanda penutup yang menandakan konsonan mati di akhir suku kata, seperti <em>gasing atas</em> dan <em>gasing bawah</em>.</p>
+                    </div>
+                    <div class="aksara-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Sikat (Konsonan Rangkap)</h4>
+                        <p class="text-sm text-gray-400">Tanda khusus untuk menuliskan dua konsonan yang bertemu dalam satu suku kata, menunjukkan kompleksitas fonetik bahasa Rejang.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">03.</span> Fungsi dan Media Penulisan Tradisional
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Pada masa lalu, Aksara Kaganga tidak dituliskan di atas kertas, melainkan pada media alami yang tersedia di lingkungan sekitar. Media-media tersebut antara lain:
+                </p>
+                <ul class="space-y-4 text-gray-400">
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Bambu (Tambung):</strong> Media paling umum, dituliskan dengan cara mengukir menggunakan pisau kecil (<em>kidu</em>).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Kulit Kayu:</strong> Digunakan untuk naskah-naskah penting seperti mantra, doa, atau perjanjian adat.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Tanduk Kerbau:</strong> Media yang lebih tahan lama, sering digunakan untuk jimat atau simbol status.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Logam (Emas/Perak):</strong> Digunakan oleh kalangan bangsawan untuk surat perjanjian atau cap resmi.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">04.</span> Pelestarian di Era Modern
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Memasuki abad ke-20, penggunaan Aksara Kaganga mulai tergeser oleh aksara Latin. Namun, kesadaran akan pentingnya warisan budaya ini memicu berbagai upaya pelestarian:
+                </p>
+                <ul class="space-y-4 text-gray-400">
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Masukkan dalam Kurikulum Muatan Lokal:</strong> Beberapa sekolah di Rejang Lebong dan Bengkulu mulai mengajarkan Aksara Kaganga sebagai bagian dari pelajaran budaya daerah.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Digitalisasi dan Font:</strong> Pengembang lokal telah menciptakan <em>font</em> digital Kaganga agar dapat digunakan di komputer dan ponsel pintar.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Festival Budaya:</strong> Lomba menulis Kaganga menjadi salah satu agenda rutin dalam Festival Budaya Rejang Lebong.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="bg-luxury-gold/5 p-8 rounded-2xl border border-luxury-gold/20">
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4">Rangkuman Bab</h2>
+                <p class="text-gray-400">
+                    Bab ini telah menguraikan Aksara Kaganga sebagai warisan intelektual masyarakat Rejang, mulai dari struktur (Ka-Ga-Nga, Anak Surat, Gasing, Sikat), media penulisan tradisional (bambu, kulit kayu, tanduk, logam), hingga upaya pelestarian di era modern. Pemahaman terhadap aksara ini penting untuk mengapresiasi kekayaan literasi tradisional Nusantara.
+                </p>
+                <div class="mt-6 flex gap-4">
+                    <a href="uji Formatif 3.html" class="inline-flex items-center gap-2 px-6 py-3 bg-luxury-gold text-luxury-950 font-semibold rounded-lg hover:bg-yellow-400 transition duration-300">
+                        Kerjakan Uji Formatif Bab 3
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/10 py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-600 text-sm">&copy; 2026 Muhammad Shidiequel Amin, S.Pd. | Program Pascasarjana IAIN Curup.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

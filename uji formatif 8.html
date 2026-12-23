@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uji Formatif Bab 8 - Kesenian Budaya Rejang Lebong</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: { 950: '#05080F', 900: '#0B0F19', 800: '#151B2B', gold: '#D4AF37', goldLight: '#F3E5AB' }
+                    },
+                    fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['"Inter"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient { background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .gold-border { border: 1px solid rgba(212, 175, 55, 0.25); }
+        .option-label { transition: all 0.2s ease; cursor: pointer; }
+        .option-label:hover { background-color: rgba(212, 175, 55, 0.1); border-color: #D4AF37; }
+        input[type="radio"]:checked + .option-label { background-color: rgba(212, 175, 55, 0.2); border-color: #D4AF37; color: #F3E5AB; }
+    </style>
+</head>
+<body class="bg-luxury-950 text-gray-300 font-sans antialiased selection:bg-luxury-gold selection:text-luxury-950">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-luxury-950/80 backdrop-blur-md border-b border-luxury-gold/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="8.html" class="flex items-center gap-2 text-luxury-gold hover:text-white transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                <span class="font-serif font-semibold">Kembali ke Materi Bab 8</span>
+            </a>
+            <a href="index.html" class="text-sm text-gray-500 hover:text-luxury-gold transition">Ke Beranda</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-16 max-w-3xl">
+        <div class="mb-12 text-center">
+            <span class="text-luxury-gold font-medium tracking-widest uppercase text-sm">Evaluasi Pembelajaran</span>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold text-white mt-3 mb-6">Uji Formatif Bab 8</h1>
+            <p class="text-gray-400 font-light">Uji pemahaman Anda mengenai fenomena Gitar Tunggal sebagai seni kontemporer Urang Rejang.</p>
+        </div>
+
+        <form id="quizForm" class="space-y-8">
+            <!-- Soal 1 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">1. Karakteristik utama yang membedakan Gitar Tunggal Rejang dari genre musik gitar lainnya adalah...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q1" id="q1a" value="a" class="peer hidden">
+                        <label for="q1a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Penggunaan gitar listrik dengan efek distorsi yang keras</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q1" id="q1b" value="b" class="peer hidden">
+                        <label for="q1b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Teknik petikan fingerstyle khas dengan tembang berbahasa Rejang dan nuansa melankolis</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q1" id="q1c" value="c" class="peer hidden">
+                        <label for="q1c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Penggunaan ensembl musik lengkap dengan drum dan bass</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q1" id="q1d" value="d" class="peer hidden">
+                        <label for="q1d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Lirik dalam bahasa Inggris dengan tema universal</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 2 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">2. Lagu "Batang Hari Sembilan" menjadi ikon Gitar Tunggal Rejang karena...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q2" id="q2a" value="a" class="peer hidden">
+                        <label for="q2a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Merupakan lagu pop internasional yang diaransemen ulang</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q2" id="q2b" value="b" class="peer hidden">
+                        <label for="q2b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Menjadi simbol identitas Rejang, dengan metafora sembilan sungai yang mewakili kerinduan pada tanah leluhur</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q2" id="q2c" value="c" class="peer hidden">
+                        <label for="q2c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Menggunakan bahasa asing sehingga mudah diterima pasar global</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q2" id="q2d" value="d" class="peer hidden">
+                        <label for="q2d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Hanya dimainkan dalam ritual adat sakral</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 3 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">3. Perbedaan mendasar antara Gitar Tunggal dan musik tradisional Rejang (Kulintang, Krilu, Dol) terletak pada...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q3" id="q3a" value="a" class="peer hidden">
+                        <label for="q3a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Gitar Tunggal lebih mahal dan eksklusif</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q3" id="q3b" value="b" class="peer hidden">
+                        <label for="q3b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Gitar Tunggal bersifat populer dan bebas berkreasi, sedangkan musik tradisional bersifat sakral dan terikat aturan adat</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q3" id="q3c" value="c" class="peer hidden">
+                        <label for="q3c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Gitar Tunggal hanya dimainkan oleh tetua adat</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q3" id="q3d" value="d" class="peer hidden">
+                        <label for="q3d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Musik tradisional tidak memiliki nilai artistik</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 4 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">4. Bagi urang Rejang yang merantau, Gitar Tunggal berfungsi sebagai...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q4" id="q4a" value="a" class="peer hidden">
+                        <label for="q4a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Alat untuk melupakan kampung halaman</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q4" id="q4b" value="b" class="peer hidden">
+                        <label for="q4b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Pengingat emosional akan kampung halaman dan penanda identitas budaya di perantauan</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q4" id="q4c" value="c" class="peer hidden">
+                        <label for="q4c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Alat untuk bersaing dengan musisi daerah lain</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q4" id="q4d" value="d" class="peer hidden">
+                        <label for="q4d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Sekadar hobi tanpa makna kultural</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 5 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">5. Strategi yang PALING TEPAT untuk melestarikan Gitar Tunggal di era digital adalah...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q5" id="q5a" value="a" class="peer hidden">
+                        <label for="q5a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Melarang generasi muda mendengarkan musik pop internasional</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q5" id="q5b" value="b" class="peer hidden">
+                        <label for="q5b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Mengganti seluruh lirik bahasa Rejang dengan bahasa Indonesia agar lebih populer</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q5" id="q5c" value="c" class="peer hidden">
+                        <label for="q5c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Memanfaatkan platform digital, kolaborasi genre modern, festival, dan integrasi kurikulum tanpa kehilangan esensi bahasa dan gaya Rejang</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q5" id="q5d" value="d" class="peer hidden">
+                        <label for="q5d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Menyimpan seluruh rekaman Gitar Tunggal di museum dan tidak mempublikasikannya</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="pt-4">
+                <button type="button" onclick="checkAnswers()" class="w-full py-4 bg-luxury-gold text-luxury-950 font-bold text-lg rounded-xl hover:bg-yellow-400 transition duration-300 shadow-lg shadow-luxury-gold/20">
+                    Periksa Jawaban
+                </button>
+            </div>
+        </form>
+
+        <!-- Result Section (Hidden by default) -->
+        <div id="resultSection" class="hidden mt-10 p-8 rounded-2xl bg-luxury-800/50 border-2 border-luxury-gold text-center backdrop-blur-md">
+            <h2 class="font-serif text-3xl font-bold text-white mb-2">Hasil Uji Formatif</h2>
+            <div class="text-5xl font-bold gold-gradient my-4" id="scoreDisplay">0/5</div>
+            <p class="text-gray-400 mb-6" id="feedbackText">Teruslah belajar untuk mendalami fenomena Gitar Tunggal Rejang Lebong.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="8.html" class="px-6 py-3 border border-luxury-gold text-luxury-gold rounded-lg hover:bg-luxury-gold/10 transition">Ulangi Materi</a>
+                <a href="9.html" class="px-6 py-3 bg-luxury-gold text-luxury-950 font-semibold rounded-lg hover:bg-yellow-400 transition">Lanjut ke Bab 9</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/10 py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-600 text-sm">&copy; 2026 Muhammad Shidiequel Amin, S.Pd. | Program Pascasarjana IAIN Curup.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        function checkAnswers() {
+            const answers = { q1: 'b', q2: 'b', q3: 'b', q4: 'b', q5: 'c' };
+            let score = 0;
+            let total = Object.keys(answers).length;
+            let allAnswered = true;
+
+            for (let q in answers) {
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+                if (!selected) {
+                    allAnswered = false;
+                    break;
+                }
+                if (selected.value === answers[q]) {
+                    score++;
+                }
+            }
+
+            if (!allAnswered) {
+                alert("Mohon lengkapi semua pertanyaan sebelum memeriksa jawaban.");
+                return;
+            }
+
+            // Display Result
+            const resultSection = document.getElementById('resultSection');
+            const scoreDisplay = document.getElementById('scoreDisplay');
+            const feedbackText = document.getElementById('feedbackText');
+
+            scoreDisplay.textContent = `${score}/${total}`;
+            
+            if (score === total) {
+                feedbackText.textContent = "Luar biasa! Pemahaman Anda tentang fenomena Gitar Tunggal Rejang Lebong sangat mendalam.";
+                feedbackText.className = "text-luxury-gold font-medium mb-6";
+            } else if (score >= total / 2) {
+                feedbackText.textContent = "Bagus! Anda memahami konsep dasarnya, namun ada beberapa detail yang perlu ditinjau kembali.";
+                feedbackText.className = "text-gray-300 mb-6";
+            } else {
+                feedbackText.textContent = "Jangan menyerah! Silakan baca kembali Materi Bab 8 untuk memperkuat pemahaman Anda tentang Gitar Tunggal.";
+                feedbackText.className = "text-gray-400 mb-6";
+            }
+
+            resultSection.classList.remove('hidden');
+            resultSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 9: Upacara Adat - Bekejai dan Ritual Kehidupan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: { 950: '#05080F', 900: '#0B0F19', 800: '#151B2B', gold: '#D4AF37', goldLight: '#F3E5AB' }
+                    },
+                    fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['"Inter"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient { background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .gold-border { border: 1px solid rgba(212, 175, 55, 0.25); }
+        .ritual-card { transition: all 0.3s ease; }
+        .ritual-card:hover { transform: translateY(-4px); border-color: #D4AF37; }
+        .timeline-line { position: relative; }
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #D4AF37, transparent);
+        }
+    </style>
+</head>
+<body class="bg-luxury-950 text-gray-300 font-sans antialiased selection:bg-luxury-gold selection:text-luxury-950">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-luxury-950/80 backdrop-blur-md border-b border-luxury-gold/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-luxury-gold hover:text-white transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                <span class="font-serif font-semibold">Kembali ke Beranda</span>
+            </a>
+            <span class="text-sm text-gray-500 hidden sm:block">Kesenian Budaya Rejang Lebong</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-16 max-w-4xl">
+        <div class="mb-12 text-center">
+            <span class="text-luxury-gold font-medium tracking-widest uppercase text-sm">Bab 9</span>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold text-white mt-3 mb-6">Upacara Adat: Bekejai dan Ritual Kehidupan</h1>
+            <div class="h-1 w-32 bg-luxury-gold mx-auto rounded-full"></div>
+        </div>
+
+        <article class="space-y-10 text-lg leading-relaxed font-light">
+            <section class="bg-luxury-800/30 p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">01.</span> Pengantar: Upacara sebagai Jendela Kosmologi
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Upacara adat dalam masyarakat Rejang Lebong bukan sekadar seremonial — ia adalah <strong>jendela kosmologi</strong> yang membuka pandangan hidup masyarakat terhadap hubungan antara manusia, alam, leluhur, dan Sang Pencipta. Setiap gerakan, setiap mantra, setiap sesaji memiliki makna yang dalam dan terstruktur.
+                </p>
+                <p class="text-gray-400">
+                    Dalam upacara adat, seluruh elemen kesenian Rejang bertemu: tari (Kejei), musik (Krilu, Kulintang, Dol), bahasa (pantun dan mantra), arsitektur (Bubungan Lima sebagai panggung ritual), dan filosofi (<em>Berkolok</em> sebagai penggerak kolektif). Upacara adat adalah <em>total work of art</em> masyarakat Rejang.
+                </p>
+                <div class="border-l-4 border-luxury-gold pl-6 py-2 bg-luxury-900/50 rounded-r-lg my-6">
+                    <p class="text-luxury-goldLight italic font-serif text-xl">
+                        "Upacara adat adalah tempat di mana masa lalu, masa kini, dan masa depan bertemu — di mana leluhur berbicara, komunitas bersatu, dan identitas ditegaskan."
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">02.</span> Bekejai: Ritual Agung Masyarakat Rejang
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    <strong>Bekejai</strong> adalah salah satu ritual paling sakral dan agung dalam masyarakat Rejang. Kata <em>"kejai"</em> merujuk pada sejenis wadah tradisional dari anyaman bambu yang digunakan untuk menampung hasil bumi atau sesaji. Bekejai secara harfiah berarti "melakukan ritual dengan kejai" — sebuah upacara syukuran dan permohonan berkah.
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-4 my-6">
+                    <div class="ritual-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Tujuan Ritual</h4>
+                        <p class="text-sm text-gray-400">Bekejai dilaksanakan sebagai wujud syukur atas hasil panen, tolak bala, permohonan kesembuhan, atau ucapan terima kasih kepada leluhur dan Yang Ilahi atas keberkahan yang diterima.</p>
+                    </div>
+                    <div class="ritual-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Waktu Pelaksanaan</h4>
+                        <p class="text-sm text-gray-400">Biasanya dilaksanakan setelah musim panen, pada moment-moment penting siklus hidup, atau ketika komunitas menghadapi tantangan bersama (wabah, bencana, konflik).</p>
+                    </div>
+                    <div class="ritual-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Pelaksana Ritual</h4>
+                        <p class="text-sm text-gray-400">Dipimpin oleh <em>tetua adat</em> atau <em>dukun adat</em> yang telah melalui proses pewarisan pengetahuan spiritual. Seluruh komunitas terlibat sebagai partisipan aktif.</p>
+                    </div>
+                    <div class="ritual-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Sesaji dan Simbol</h4>
+                        <p class="text-sm text-gray-400">Kejai diisi dengan hasil bumi (padi, buah-buahan), kue tradisional, dan benda-benda simbolis. Setiap item memiliki makna: padi = kesuburan, kue = kemanisan hidup, dll.</p>
+                    </div>
+                </div>
+
+                <h3 class="font-serif text-xl font-semibold text-white mt-8 mb-4">Rangkaian Tahapan Bekejai</h3>
+                <div class="space-y-4 timeline-line pl-12">
+                    <div class="relative">
+                        <div class="absolute -left-12 top-2 w-10 h-10 rounded-full bg-luxury-gold/20 border-2 border-luxury-gold flex items-center justify-center">
+                            <span class="text-luxury-gold font-bold text-sm">1</span>
+                        </div>
+                        <div class="bg-luxury-900/50 p-5 rounded-xl border border-luxury-gold/20">
+                            <h4 class="text-luxury-gold font-semibold mb-2">Persiapan (Nggat)</h4>
+                            <p class="text-sm text-gray-400">Komunitas berkumpul untuk menyiapkan sesaji, membersihkan lokasi ritual, dan melakukan puasa atau pantangan tertentu sebagai bentuk penyucian diri.</p>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-12 top-2 w-10 h-10 rounded-full bg-luxury-gold/20 border-2 border-luxury-gold flex items-center justify-center">
+                            <span class="text-luxury-gold font-bold text-sm">2</span>
+                        </div>
+                        <div class="bg-luxury-900/50 p-5 rounded-xl border border-luxury-gold/20">
+                            <h4 class="text-luxury-gold font-semibold mb-2">Pembukaan dengan Krilu</h4>
+                            <p class="text-sm text-gray-400">Tetua adat meniup Krilu untuk "memanggil" kehadiran leluhur dan roh penjaga. Suara Krilu menjadi penanda bahwa ruang profan telah berubah menjadi ruang sakral.</p>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-12 top-2 w-10 h-10 rounded-full bg-luxury-gold/20 border-2 border-luxury-gold flex items-center justify-center">
+                            <span class="text-luxury-gold font-bold text-sm">3</span>
+                        </div>
+                        <div class="bg-luxury-900/50 p-5 rounded-xl border border-luxury-gold/20">
+                            <h4 class="text-luxury-gold font-semibold mb-2">Inti Ritual (Mantra dan Doa)</h4>
+                            <p class="text-sm text-gray-400">Tetua adat melantunkan mantra dalam bahasa Rejang kuno, menyampaikan permohonan, ucapan syukur, dan doa kepada leluhur dan Yang Ilahi. Tari Kejei sering mengiringi tahap ini.</p>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="absolute -left-12 top-2 w-10 h-10 rounded-full bg-luxury-gold/20 border-2 border-luxury-gold flex items-center justify-center">
+                            <span class="text-luxury-gold font-bold text-sm">4</span>
+                        </div>
+                        <div class="bg-luxury-900/50 p-5 rounded-xl border border-luxury-gold/20">
+                            <h4 class="text-luxury-gold font-semibold mb-2">Penutup dan Makan Bersama</h4>
+                            <p class="text-sm text-gray-400">Ritual diakhiri dengan doa penutup, kemudian seluruh komunitas makan bersama dari sesaji yang telah diberkati. Ini adalah manifestasi <em>Berkolok</em> — berbagi berkah secara kolektif.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">03.</span> Upacara Siklus Hidup: Dari Lahir hingga Wafat
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Masyarakat Rejang memiliki rangkaian upacara yang menandai setiap fase penting dalam kehidupan manusia. Setiap upacara merupakan <em>rite of passage</em> — transisi dari satu status ke status lainnya.
+                </p>
+
+                <div class="space-y-6">
+                    <!-- Kelahiran -->
+                    <div class="p-6 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="text-3xl">🌱</span>
+                            <h4 class="text-luxury-gold font-serif font-semibold text-xl">Upacara Kelahiran (Nggat Bayi)</h4>
+                        </div>
+                        <p class="text-gray-400 mb-3">Diraksanakan setelah bayi lahir, biasanya pada hari ke-7 atau ke-40. Rangkaian upacara meliputi:</p>
+                        <ul class="space-y-2 text-gray-400 text-sm ml-4">
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Upacara Akekah:</strong> Penyembelihan hewan sebagai wujud syukur (akulturasi dengan nilai Islam).</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Pemberian Nama Adat:</strong> Nama yang diberikan sering kali mengandung doa dan harapan, serta merujuk pada leluhur atau peristiwa penting.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Doa Perlindungan:</strong> Tetua adat melantunkan mantra untuk memohon perlindungan roh leluhur atas bayi.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Penanaman Ari-ari:</strong> Ari-ari bayi ditanam di lokasi khusus dengan ritual tertentu, dianggap sebagai "saudara" bayi yang melindunginya.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Dewasa / Perkawinan -->
+                    <div class="p-6 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="text-3xl">💍</span>
+                            <h4 class="text-luxury-gold font-serif font-semibold text-xl">Upacara Perkawinan Adat</h4>
+                        </div>
+                        <p class="text-gray-400 mb-3">Perkawinan dalam budaya Rejang bukan sekadar penyatuan dua individu, melainkan penyatuan dua keluarga besar dan dua Jurai. Rangkaian upacara meliputi:</p>
+                        <ul class="space-y-2 text-gray-400 text-sm ml-4">
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Meminang (Merisik):</strong> Keluarga pria datang ke keluarga wanita dengan membawa sirih dan pantun sebagai pembuka.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Berbalas Pantun:</strong> Tradisi berbalas pantun antara kedua keluarga, menguji kefasihan dan kearifan.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Serah Terima Jujuran:</strong> Pemberian mas kawin dan hadiah adat sebagai simbol tanggung jawab pria.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Akad Nikah (Islam):</strong> Disertai doa dan restu tetua adat.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Resepsi Adat:</strong> Diiringi Tari Andun, Kulintang, dan Gitar Tunggal. Pengantin mengenakan busana adat lengkap.</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Kematian -->
+                    <div class="p-6 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="text-3xl">🕊️</span>
+                            <h4 class="text-luxury-gold font-serif font-semibold text-xl">Upacara Kematian (Ngantuk Pulang)</h4>
+                        </div>
+                        <p class="text-gray-400 mb-3">Kematian dalam pandangan Rejang adalah "pulang" — kembali ke alam leluhur. Rangkaian upacara meliputi:</p>
+                        <ul class="space-y-2 text-gray-400 text-sm ml-4">
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Memandikan dan Mengafani:</strong> Dilakukan oleh keluarga dekat sesuai syariat Islam.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Doa Arwah:</strong> Tetua adat melantunkan mantra khusus untuk memandu arwah menuju alam leluhur.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Tradisi Tahlilan:</strong> Keluarga berduka menerima kunjungan komunitas yang membawa makanan dan mendoakan arwah selama 7, 40, hingga 1000 hari.</span></li>
+                            <li class="flex items-start gap-2"><span class="text-luxury-gold">◆</span><span><strong>Upacara Ngebak Tanah:</strong> Ritual khusus setelah pemakaman untuk "menenangkan" arwah dan memastikan transisinya lancar.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">04.</span> Nilai Ber kolok dalam Upacara Adat
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Setiap upacara adat Rejang adalah manifestasi nyata dari nilai <strong>Berkolok</strong>. Gotong royong spiritual ini terwujud dalam berbagai bentuk:
+                </p>
+                <ul class="space-y-4 text-gray-400">
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Gotong Royong Material:</strong> Warga secara sukarela menyumbang bahan makanan, bantuan tenaga, dan perlengkapan upacara tanpa mengharapkan imbalan.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Gotong Royong Spiritual:</strong> Doa bersama menciptakan energi kolektif yang diyakini memperkuat efektivitas ritual.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Gotong Royong Emosional:</strong> Kehadiran komunitas memberikan dukungan psikologis bagi keluarga yang sedang mengalami momen penting (sukacita atau duka).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Gotong Royong Pengetahuan:</strong> Generasi tua mentransmisikan pengetahuan ritual kepada generasi muda melalui partisipasi langsung.</span>
+                    </li>
+                </ul>
+                <div class="border-l-4 border-luxury-gold pl-6 py-2 bg-luxury-900/50 rounded-r-lg my-6">
+                    <p class="text-luxury-goldLight italic font-serif text-xl">
+                        "Dalam upacara adat, tidak ada penonton — semua adalah pelaku. Inilah esensi <em>Berkolok</em>."
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">05.</span> Akulturasi Islam dan Adat dalam Upacara
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Seperti dibahas pada Bab 2, masyarakat Rejang menganut prinsip <em>"Adat bersendi syarak, syarak bersendi Kitabullah"</em>. Prinsip ini terwujud nyata dalam upacara adat, di mana unsur Islam dan adat pra-Islam hidup berdampingan secara harmonis.
+                </p>
+                <div class="grid md:grid-cols-2 gap-4 my-6">
+                    <div class="ritual-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Unsur Islam</h4>
+                        <p class="text-sm text-gray-400">Bacaan Al-Qur'an, doa-doa Islam, akad nikah, tahlilan, akekah, dan pemakaman sesuai syariat.</p>
+                    </div>
+                    <div class="ritual-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Unsur Adat Pra-Islam</h4>
+                        <p class="text-sm text-gray-400">Mantra Rejang kuno, sesaji (kejai), Tari Kejei, alunan Krilu, dan ritual pemanggilan leluhur.</p>
+                    </div>
+                </div>
+                <p class="text-gray-400">
+                    Akulturasi ini bukan sinkretisme yang membingungkan, melainkan integrasi yang elegan — di mana nilai-nilai Islam memberikan kerangka spiritual universal, sementara adat Rejang memberikan ekspresi kultural yang khas. Keduanya saling memperkaya tanpa saling menghapus.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">06.</span> Tantangan Pelestarian di Era Modern
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Upacara adat Rejang menghadapi berbagai tantangan di era modern:
+                </p>
+                <ul class="space-y-4 text-gray-400 mb-6">
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Regenerasi Tetua Adat:</strong> Jumlah tetua adat yang menguasai ritual secara utuh semakin berkurang. Banyak pengetahuan spiritual yang belum terdokumentasi.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Pergeseran Nilai:</strong> Generasi muda urban cenderung melihat upacara adat sebagai "kuno" dan tidak relevan dengan kehidupan modern.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Komersialisasi:</strong> Beberapa upacara adat "dipentaskan" untuk pariwisata, mengaburkan makna sakralnya.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Konflik dengan Norma Agama:</strong> Beberapa unsur ritual pra-Islam dianggap bertentangan dengan pemahaman agama tertentu, menciptakan ketegangan.</span>
+                    </li>
+                </ul>
+                <p class="text-gray-400 mb-4">
+                    Upaya pelestarian yang dilakukan:
+                </p>
+                <ul class="space-y-4 text-gray-400">
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Dokumentasi Audio-Visual:</strong> Perekaman ritual oleh peneliti dan komunitas untuk arsip digital.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Program Pewarisan:</strong> Tetua adat secara aktif mengajarkan ritual kepada generasi muda yang berminat.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Dialog Lintas Generasi:</strong> Forum diskusi yang mempertemukan tetua adat, ulama, dan generasi muda untuk mencari titik temu.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Festival Budaya:</strong> Penyelenggaraan festival yang menampilkan upacara adat dalam konteks yang tepat dan edukatif.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="bg-luxury-gold/5 p-8 rounded-2xl border border-luxury-gold/20">
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4">Rangkuman Bab</h2>
+                <p class="text-gray-400">
+                    Bab ini telah menguraikan kekayaan upacara adat Rejang Lebong melalui <strong>Bekejai</strong> (ritual agung syukuran dan tolak bala) serta rangkaian <strong>upacara siklus hidup</strong> (kelahiran, perkawinan, kematian). Setiap upacara merupakan manifestasi nilai <em>Berkolok</em> dan akulturasi harmonis antara Islam dan adat pra-Islam. Meskipun menghadapi tantangan modernisasi, berbagai upaya pelestarian dilakukan melalui dokumentasi, pewarisan pengetahuan, dialog lintas generasi, dan festival budaya.
+                </p>
+                <div class="mt-6 flex gap-4">
+                    <a href="uji Formatif 9.html" class="inline-flex items-center gap-2 px-6 py-3 bg-luxury-gold text-luxury-950 font-semibold rounded-lg hover:bg-yellow-400 transition duration-300">
+                        Kerjakan Uji Formatif Bab 9
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/10 py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-600 text-sm">&copy; 2026 Muhammad Shidiequel Amin, S.Pd. | Program Pascasarjana IAIN Curup.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uji Formatif Bab 6 - Kesenian Budaya Rejang Lebong</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: { 950: '#05080F', 900: '#0B0F19', 800: '#151B2B', gold: '#D4AF37', goldLight: '#F3E5AB' }
+                    },
+                    fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['"Inter"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient { background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .gold-border { border: 1px solid rgba(212, 175, 55, 0.25); }
+        .option-label { transition: all 0.2s ease; cursor: pointer; }
+        .option-label:hover { background-color: rgba(212, 175, 55, 0.1); border-color: #D4AF37; }
+        input[type="radio"]:checked + .option-label { background-color: rgba(212, 175, 55, 0.2); border-color: #D4AF37; color: #F3E5AB; }
+    </style>
+</head>
+<body class="bg-luxury-950 text-gray-300 font-sans antialiased selection:bg-luxury-gold selection:text-luxury-950">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-luxury-950/80 backdrop-blur-md border-b border-luxury-gold/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="6.html" class="flex items-center gap-2 text-luxury-gold hover:text-white transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                <span class="font-serif font-semibold">Kembali ke Materi Bab 6</span>
+            </a>
+            <a href="index.html" class="text-sm text-gray-500 hover:text-luxury-gold transition">Ke Beranda</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-16 max-w-3xl">
+        <div class="mb-12 text-center">
+            <span class="text-luxury-gold font-medium tracking-widest uppercase text-sm">Evaluasi Pembelajaran</span>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold text-white mt-3 mb-6">Uji Formatif Bab 6</h1>
+            <p class="text-gray-400 font-light">Uji pemahaman Anda mengenai seni musik tradisional Rejang Lebong: Kulintang, Krilu, dan Dol.</p>
+        </div>
+
+        <form id="quizForm" class="space-y-8">
+            <!-- Soal 1 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">1. Dalam ensembl musik tradisional Rejang, Kulintang berfungsi sebagai...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q1" id="q1a" value="a" class="peer hidden">
+                        <label for="q1a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Penjaga ritme utama yang menggerakkan seluruh komposisi</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q1" id="q1b" value="b" class="peer hidden">
+                        <label for="q1b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Pembawa melodi utama yang menciptakan suasana megah dan meriah</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q1" id="q1c" value="c" class="peer hidden">
+                        <label for="q1c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Media spiritual untuk memanggil roh leluhur</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q1" id="q1d" value="d" class="peer hidden">
+                        <label for="q1d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Alat musik hiburan yang dimainkan untuk pesta rakyat</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 2 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">2. Krilu dalam budaya Rejang Lebong memiliki fungsi yang paling tepat digambarkan sebagai...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q2" id="q2a" value="a" class="peer hidden">
+                        <label for="q2a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Alat musik untuk mengiringi tari pergaulan muda-mudi</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q2" id="q2b" value="b" class="peer hidden">
+                        <label for="q2b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Media sakral penghubung dunia manusia dengan dimensi spiritual leluhur</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q2" id="q2c" value="c" class="peer hidden">
+                        <label for="q2c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Alat komunikasi jarak jauh antar desa</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q2" id="q2d" value="d" class="peer hidden">
+                        <label for="q2d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Instrumen utama dalam pertunjukan musik modern Rejang</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 3 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">3. Dalam ensembl musik tradisional Rejang, Dol berperan sebagai...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q3" id="q3a" value="a" class="peer hidden">
+                        <label for="q3a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Penjaga ritme dan dinamika yang menjadi "jantung" komposisi</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q3" id="q3b" value="b" class="peer hidden">
+                        <label for="q3b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Pembawa melodi utama</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q3" id="q3c" value="c" class="peer hidden">
+                        <label for="q3c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Alat musik yang hanya dimainkan dalam ritual pengobatan</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q3" id="q3d" value="d" class="peer hidden">
+                        <label for="q3d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Instrumen hiasan yang tidak memiliki fungsi musikal</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 4 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">4. Salah satu tantangan utama pelestarian musik tradisional Rejang di era modern adalah...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q4" id="q4a" value="a" class="peer hidden">
+                        <label for="q4a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Kurangnya bahan baku untuk membuat instrumen tradisional</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q4" id="q4b" value="b" class="peer hidden">
+                        <label for="q4b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Larangan pemerintah terhadap pertunjukan musik tradisional</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q4" id="q4c" value="c" class="peer hidden">
+                        <label for="q4c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Regenerasi pemain yang terhambat karena generasi muda lebih tertarik musik pop, serta konteks upacara yang semakin jarang</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q4" id="q4d" value="d" class="peer hidden">
+                        <label for="q4d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Musik tradisional Rejang tidak memiliki nilai artistik</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soal 5 -->
+            <div class="bg-luxury-800/30 p-6 md:p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h3 class="font-serif text-xl font-semibold text-white mb-4">5. Harmoni antara Kulintang, Krilu, dan Dol dalam pertunjukan musik tradisional Rejang mencerminkan...</h3>
+                <div class="space-y-3">
+                    <div class="relative">
+                        <input type="radio" name="q5" id="q5a" value="a" class="peer hidden">
+                        <label for="q5a" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">A. Kompetisi antar-instrumen untuk mendapatkan perhatian penonton</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q5" id="q5b" value="b" class="peer hidden">
+                        <label for="q5b" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">B. Kosmologi Rejang: keseimbangan antara manusia, alam, dan Yang Ilahi</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q5" id="q5c" value="c" class="peer hidden">
+                        <label for="q5c" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">C. Dominasi Kulintang atas instrumen lainnya</label>
+                    </div>
+                    <div class="relative">
+                        <input type="radio" name="q5" id="q5d" value="d" class="peer hidden">
+                        <label for="q5d" class="option-label block p-4 rounded-lg border border-gray-700 text-gray-400 peer-checked:border-luxury-gold peer-checked:text-luxury-goldLight">D. Pengaruh musik Barat yang masuk ke Rejang</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <div class="pt-4">
+                <button type="button" onclick="checkAnswers()" class="w-full py-4 bg-luxury-gold text-luxury-950 font-bold text-lg rounded-xl hover:bg-yellow-400 transition duration-300 shadow-lg shadow-luxury-gold/20">
+                    Periksa Jawaban
+                </button>
+            </div>
+        </form>
+
+        <!-- Result Section (Hidden by default) -->
+        <div id="resultSection" class="hidden mt-10 p-8 rounded-2xl bg-luxury-800/50 border-2 border-luxury-gold text-center backdrop-blur-md">
+            <h2 class="font-serif text-3xl font-bold text-white mb-2">Hasil Uji Formatif</h2>
+            <div class="text-5xl font-bold gold-gradient my-4" id="scoreDisplay">0/5</div>
+            <p class="text-gray-400 mb-6" id="feedbackText">Teruslah belajar untuk mendalami seni musik tradisional Rejang Lebong.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="6.html" class="px-6 py-3 border border-luxury-gold text-luxury-gold rounded-lg hover:bg-luxury-gold/10 transition">Ulangi Materi</a>
+                <a href="7.html" class="px-6 py-3 bg-luxury-gold text-luxury-950 font-semibold rounded-lg hover:bg-yellow-400 transition">Lanjut ke Bab 7</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/10 py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-600 text-sm">&copy; 2026 Muhammad Shidiequel Amin, S.Pd. | Program Pascasarjana IAIN Curup.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Script -->
+    <script>
+        function checkAnswers() {
+            const answers = { q1: 'b', q2: 'b', q3: 'a', q4: 'c', q5: 'b' };
+            let score = 0;
+            let total = Object.keys(answers).length;
+            let allAnswered = true;
+
+            for (let q in answers) {
+                const selected = document.querySelector(`input[name="${q}"]:checked`);
+                if (!selected) {
+                    allAnswered = false;
+                    break;
+                }
+                if (selected.value === answers[q]) {
+                    score++;
+                }
+            }
+
+            if (!allAnswered) {
+                alert("Mohon lengkapi semua pertanyaan sebelum memeriksa jawaban.");
+                return;
+            }
+
+            // Display Result
+            const resultSection = document.getElementById('resultSection');
+            const scoreDisplay = document.getElementById('scoreDisplay');
+            const feedbackText = document.getElementById('feedbackText');
+
+            scoreDisplay.textContent = `${score}/${total}`;
+            
+            if (score === total) {
+                feedbackText.textContent = "Luar biasa! Pemahaman Anda tentang seni musik tradisional Rejang Lebong sangat mendalam.";
+                feedbackText.className = "text-luxury-gold font-medium mb-6";
+            } else if (score >= total / 2) {
+                feedbackText.textContent = "Bagus! Anda memahami konsep dasarnya, namun ada beberapa detail yang perlu ditinjau kembali.";
+                feedbackText.className = "text-gray-300 mb-6";
+            } else {
+                feedbackText.textContent = "Jangan menyerah! Silakan baca kembali Materi Bab 6 untuk memperkuat pemahaman Anda tentang Kulintang, Krilu, dan Dol.";
+                feedbackText.className = "text-gray-400 mb-6";
+            }
+
+            resultSection.classList.remove('hidden');
+            resultSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+</html>

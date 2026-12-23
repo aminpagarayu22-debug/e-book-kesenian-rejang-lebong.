@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bab 7: Arsitektur Vernakular - Rumah Adat Bubungan Lima</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: { 950: '#05080F', 900: '#0B0F19', 800: '#151B2B', gold: '#D4AF37', goldLight: '#F3E5AB' }
+                    },
+                    fontFamily: { serif: ['"Playfair Display"', 'serif'], sans: ['"Inter"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gold-gradient { background: linear-gradient(135deg, #D4AF37 0%, #F3E5AB 50%, #D4AF37 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .gold-border { border: 1px solid rgba(212, 175, 55, 0.25); }
+        .arch-card { transition: all 0.3s ease; }
+        .arch-card:hover { transform: translateY(-4px); border-color: #D4AF37; }
+    </style>
+</head>
+<body class="bg-luxury-950 text-gray-300 font-sans antialiased selection:bg-luxury-gold selection:text-luxury-950">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-luxury-950/80 backdrop-blur-md border-b border-luxury-gold/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-luxury-gold hover:text-white transition">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                <span class="font-serif font-semibold">Kembali ke Beranda</span>
+            </a>
+            <span class="text-sm text-gray-500 hidden sm:block">Kesenian Budaya Rejang Lebong</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-6 py-16 max-w-4xl">
+        <div class="mb-12 text-center">
+            <span class="text-luxury-gold font-medium tracking-widest uppercase text-sm">Bab 7</span>
+            <h1 class="font-serif text-4xl md:text-5xl font-bold text-white mt-3 mb-6">Arsitektur Vernakular: Rumah Adat Bubungan Lima</h1>
+            <div class="h-1 w-32 bg-luxury-gold mx-auto rounded-full"></div>
+        </div>
+
+        <article class="space-y-10 text-lg leading-relaxed font-light">
+            <section class="bg-luxury-800/30 p-8 rounded-2xl gold-border backdrop-blur-sm">
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">01.</span> Pengantar Arsitektur Vernakular Rejang
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Arsitektur vernakular Rejang Lebong merupakan manifestasi fisik dari pandangan hidup, nilai-nilai, dan kearifan lokal masyarakat Rejang. Berbeda dengan arsitektur modern yang sering kali mengabaikan konteks lingkungan dan budaya, arsitektur vernakular Rejang lahir dari dialog intens antara manusia, alam, dan spiritualitas.
+                </p>
+                <p class="text-gray-400">
+                    Mahkota arsitektur tradisional Rejang adalah <strong>Rumah Bubungan Lima</strong> — sebuah struktur bangunan yang tidak hanya berfungsi sebagai tempat tinggal, tetapi juga sebagai simbol kosmologi, penanda status sosial, dan ruang sakral bagi pelaksanaan ritual adat.
+                </p>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">02.</span> Rumah Bubungan Lima: Struktur dan Filosofi
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    <strong>Bubungan Lima</strong> merujuk pada bentuk atap rumah yang memiliki lima bubungan (puncak atap). Struktur ini bukan sekadar pilihan estetis, melainkan mengandung makna filosofis yang dalam tentang lima prinsip kehidupan masyarakat Rejang.
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-4 my-6">
+                    <div class="arch-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Lima Bubungan</h4>
+                        <p class="text-sm text-gray-400">Melambangkan lima pilar kehidupan: <em>iman</em>, <em>ilmu</em>, <em>amal</em>, <em>adat</em>, dan <em>syarak</em>. Kelimanya harus seimbang untuk menciptakan kehidupan yang harmonis.</p>
+                    </div>
+                    <div class="arch-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Tiang Penyangga</h4>
+                        <p class="text-sm text-gray-400">Setiap tiang mewakili anggota keluarga atau kelompok kekerabatan. Tiang utama (tiang tengah) melambangkan kepala keluarga atau tetua adat yang menjadi penopang seluruh struktur.</p>
+                    </div>
+                    <div class="arch-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Tangga Masuk</h4>
+                        <p class="text-sm text-gray-400">Jumlah anak tangga selalu ganjil (biasanya 3, 5, atau 7), mencerminkan prinsip keseimbangan dan hierarki spiritual. Tangga juga simbol perjalanan dari dunia profan ke ruang sakral.</p>
+                    </div>
+                    <div class="arch-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Pembagian Ruang</h4>
+                        <p class="text-sm text-gray-400">Rumah dibagi menjadi tiga zona: <em>ruang depan</em> (publik/tamu), <em>ruang tengah</em> (keluarga), dan <em>ruang belakang</em> (sakral/private). Pembagian ini mencerminkan gradasi tingkat kesakralan.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">03.</span> Ornamen dan Ukiran: Bahasa Simbol dalam Kayu
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Setiap ukiran pada Rumah Bubungan Lima bukan sekadar dekorasi, melainkan "teks visual" yang menyampaikan pesan-pesan filosofis, doa, dan penanda sosial. Ornamen-ornamen ini mengikuti pola-pola tertentu yang telah distandarisasi oleh tradisi.
+                </p>
+                <div class="space-y-6">
+                    <div class="p-6 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-3">Motif Tumbuh-tumbuhan</h4>
+                        <p class="text-gray-400 mb-3">Motif daun, bunga, dan sulur-suluran melambangkan kesuburan, pertumbuhan, dan hubungan harmonis dengan alam. Motif ini sering ditemukan di tiang, dinding, dan jendela.</p>
+                        <div class="border-l-4 border-luxury-gold pl-4 py-2 bg-luxury-950/50 rounded-r-lg italic text-sm text-gray-500">
+                            Makna: "Seperti tanaman yang tumbuh dari tanah, manusia harus tetap berakar pada leluhur dan nilai-nilai luhur."
+                        </div>
+                    </div>
+                    <div class="p-6 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-3">Motif Geometris</h4>
+                        <p class="text-gray-400">Pola lingkaran, segitiga, dan garis-garis paralel melambangkan keteraturan kosmos, keseimbangan, dan keabadian. Motif ini sering muncul di bagian atap dan pinggiran rumah.</p>
+                    </div>
+                    <div class="p-6 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-3">Motif Hewan Simbolis</h4>
+                        <p class="text-gray-400">Burung elang (kekuatan dan kejantanan), ikan (kesuburan dan rezeki), dan kerbau (kerja keras dan pengorbanan) adalah motif hewan yang sering diukir, masing-masing membawa doa dan harapan tertentu.</p>
+                    </div>
+                    <div class="p-6 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-3">Penanda Status Sosial</h4>
+                        <p class="text-gray-400">Kompleksitas dan jumlah ukiran menunjukkan status sosial pemilik rumah. Rumah tetua adat atau bangsawan memiliki ukiran yang lebih rumit dan banyak dibandingkan rumah rakyat biasa.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">04.</span> Tata Letak Permukiman: Konsep Ruang Komunal
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Rumah Bubungan Lima tidak berdiri sendiri, melainkan merupakan bagian dari tata letak permukiman yang terencana secara komunal. Konsep penataan ini mencerminkan nilai <em>Berkolok</em> dan pentingnya kehidupan bersama dalam masyarakat Rejang.
+                </p>
+                <ul class="space-y-4 text-gray-400">
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Pusat Permukiman:</strong> Rumah tetua adat atau balai adat biasanya terletak di tengah atau di posisi yang paling tinggi, sebagai simbol kepemimpinan dan pusat pengambilan keputusan.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Pola Mengelilingi:</strong> Rumah-rumah warga mengelilingi pusat permukiman, mencerminkan prinsip kebersamaan dan perlindungan komunal.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Ruang Terbuka Komunal:</strong> Terdapat area terbuka (lapangan atau halaman bersama) yang digunakan untuk upacara adat, musyawarah, dan aktivitas komunal lainnya.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Orientasi terhadap Alam:</strong> Permukiman biasanya menghadap ke sungai atau sumber air, mencerminkan ketergantungan pada alam dan penghormatan terhadap sumber kehidupan.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">05.</span> Material dan Teknik Konstruksi Tradisional
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Pembangunan Rumah Bubungan Lima menggunakan material alami yang tersedia di lingkungan sekitar, dengan teknik konstruksi yang telah disempurnakan selama berabad-abad.
+                </p>
+                <div class="grid md:grid-cols-2 gap-4 my-6">
+                    <div class="arch-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Material Utama</h4>
+                        <p class="text-sm text-gray-400"><strong>Kayu:</strong> Kayu nangka, jati, atau meranti untuk struktur utama. <strong>Bambu:</strong> Untuk dinding dan lantai. <strong>Ijuk:</strong> Untuk atap. <strong>Batu sungai:</strong> Untuk pondasi.</p>
+                    </div>
+                    <div class="arch-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Teknik Pasak dan Sambungan</h4>
+                        <p class="text-sm text-gray-400">Rumah dibangun tanpa paku besi, melainkan menggunakan sistem pasak dan sambungan kayu yang memungkinkan struktur "bergerak" dan beradaptasi dengan perubahan cuaca serta gempa.</p>
+                    </div>
+                    <div class="arch-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Ritual Pembangunan</h4>
+                        <p class="text-sm text-gray-400">Setiap tahap pembangunan disertai ritual: pemilihan kayu di hutan, pemotongan pertama, pendirian tiang utama, hingga penyelesaian atap. Ritual ini bertujuan memohon keberkahan dan perlindungan.</p>
+                    </div>
+                    <div class="arch-card p-5 bg-luxury-900/50 rounded-xl border border-luxury-gold/20">
+                        <h4 class="text-luxury-gold font-serif font-semibold text-lg mb-2">Gotong Royong (Berkolok)</h4>
+                        <p class="text-sm text-gray-400">Pembangunan rumah adalah aktivitas komunal. Seluruh warga desa berpartisipasi tanpa upah, diakhiri dengan jamuan bersama. Ini adalah manifestasi nyata nilai <em>Berkolok</em>.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4 flex items-center gap-3">
+                    <span class="text-luxury-gold">06.</span> Tantangan dan Pelestarian di Era Modern
+                </h2>
+                <p class="text-gray-400 mb-4">
+                    Rumah Bubungan Lima menghadapi berbagai tantangan di era modern:
+                </p>
+                <ul class="space-y-4 text-gray-400 mb-6">
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Kelangkaan Material:</strong> Kayu berkualitas untuk struktur utama semakin langka akibat pembalakan liar dan alih fungsi hutan.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Biaya dan Perawatan:</strong> Biaya pembangunan dan perawatan rumah tradisional sangat tinggi, sehingga banyak yang beralih ke rumah modern.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Hilangnya Tukang Tradisional:</strong> Jumlah tukang yang menguasai teknik konstruksi tradisional semakin berkurang karena tidak ada regenerasi.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Perubahan Gaya Hidup:</strong> Generasi muda lebih memilih rumah modern yang dianggap lebih praktis dan nyaman.</span>
+                    </li>
+                </ul>
+                <p class="text-gray-400 mb-4">
+                    Upaya pelestarian yang dilakukan:
+                </p>
+                <ul class="space-y-4 text-gray-400">
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Museum dan Replika:</strong> Pembangunan museum budaya dan replika Rumah Bubungan Lima sebagai pusat edukasi dan pariwisata.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Dokumentasi Digital:</strong> Perekaman detail arsitektur, teknik konstruksi, dan makna simbolis dalam format digital untuk arsip.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Pelatihan Tukang:</strong> Program pelatihan untuk generasi muda agar menguasai teknik konstruksi tradisional.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <span class="text-luxury-gold mt-1">◆</span>
+                        <span><strong>Adaptasi Material Modern:</strong> Beberapa proyek menggunakan material modern (beton, baja) dengan tetap mempertahankan bentuk, ornamen, dan makna simbolis tradisional.</span>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="bg-luxury-gold/5 p-8 rounded-2xl border border-luxury-gold/20">
+                <h2 class="font-serif text-2xl font-semibold text-white mb-4">Rangkuman Bab</h2>
+                <p class="text-gray-400">
+                    Bab ini telah menguraikan kekayaan arsitektur vernakular Rejang Lebong melalui <strong>Rumah Bubungan Lima</strong> — struktur yang memadukan filosofi hidup (lima bubungan), simbolisme (ukiran dan ornamen), tata ruang komunal (permukiman), teknik konstruksi tradisional (pasak dan sambungan), dan nilai <em>Berkolok</em>. Meskipun menghadapi tantangan di era modern, berbagai upaya pelestarian dilakukan melalui museum, dokumentasi, pelatihan, dan adaptasi material.
+                </p>
+                <div class="mt-6 flex gap-4">
+                    <a href="uji Formatif 7.html" class="inline-flex items-center gap-2 px-6 py-3 bg-luxury-gold text-luxury-950 font-semibold rounded-lg hover:bg-yellow-400 transition duration-300">
+                        Kerjakan Uji Formatif Bab 7
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </div>
+            </section>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-900 border-t border-luxury-gold/10 py-8 mt-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-600 text-sm">&copy; 2026 Muhammad Shidiequel Amin, S.Pd. | Program Pascasarjana IAIN Curup.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
